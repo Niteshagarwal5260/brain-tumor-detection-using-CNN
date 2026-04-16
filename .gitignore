@@ -1,0 +1,6 @@
+﻿venv/
+uploads/
+.vscode/
+__pycache__/
+*.py[cod]
+*.tar.gz
